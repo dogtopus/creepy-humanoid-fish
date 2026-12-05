@@ -1,0 +1,9 @@
+{
+  "name": "creepy-humanoid-fish",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Convert standard ASAR archives to and from <creepy-humanoid-fish> obfuscated format",
+  "type": "module",
+  "bin": { "larc": "./cli.js" },
+  "engines": { "node": ">=18" }
+}
